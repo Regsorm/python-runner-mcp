@@ -1,0 +1,4 @@
+[mcp_servers.python-runner-mcp]
+url = "http://127.0.0.1:8060/mcp"
+enabled_tools = ["run_python"]
+tool_timeout_sec = 120
